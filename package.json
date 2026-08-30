@@ -1,0 +1,13 @@
+{
+  "name": "prompt-bundle-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Bundle markdown prompt templates and partials into resolved files.",
+  "author": "P. Graham",
+  "license": "MIT",
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/cli.ts",
+    "test": "node --experimental-strip-types --test test/bundle.test.ts"
+  }
+}
