@@ -8,6 +8,6 @@
   "license": "MIT",
   "scripts": {
     "check": "node --experimental-strip-types --check src/cli.ts",
-    "test": "node --experimental-strip-types --test test/bundle.test.ts"
+    "test": "node --experimental-strip-types --test test/*.test.ts"
   }
 }
