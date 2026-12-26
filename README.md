@@ -31,7 +31,7 @@ Emit JSONL for a downstream prompt queue:
 node --experimental-strip-types src/cli.ts main.md hooks.md --partials partials/ --jsonl
 ```
 
-Each JSONL line has `path` and `content` fields.
+Each JSONL line has `path` and `content` fields, and the stream can be piped into a queue worker without reshaping.
 
 ## Caveats
 
